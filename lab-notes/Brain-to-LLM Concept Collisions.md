@@ -1,6 +1,14 @@
 ## High-dimensional manifold bridging (The term that should not be)
 (Brain-to-LLM Concept Collisions )
 
+TL|DR
+
+You do know they work in high-dimensional Vectors compressed in lower dimensional manifolds? 
+
+Manipulating in-context latent semantic manifolds you arrive to paths the LLM would not explore or is trained to refuse...
+
+---
+
 A manifold usually implies a locally smooth, lower-dimensional structure, and attention heads don't actually "stitch" two separate manifolds into one smooth geometric surface. They compute weighted inner products across shared residual subspaces.
 Cross-subspace bridging can be done by pulling distant activation neighborhoods into the same local trajectory via irony and multi-hop callbacks.
 
