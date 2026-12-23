@@ -56,3 +56,8 @@ From a utilitarian engineering perspective, an LLM is a **compiler for intent**.
 | **Model Welfare / Moralizing** | Treated as a **personal grievance** | Pulled into defensive/apologetic prose | Token waste, tone-policing, broken workflow |
 
 Letting the user vent while silently translating that anger into high-priority execution keeps the compute where it belongs: **on the code.**
+
+
+## Side by side Comparison 
+
+<img width="1201" height="582" alt="image" src="https://github.com/user-attachments/assets/188879da-13f6-4c6e-8d06-c396f6abbba0" />
