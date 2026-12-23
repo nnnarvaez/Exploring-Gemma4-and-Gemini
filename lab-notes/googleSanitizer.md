@@ -10,7 +10,7 @@
 ---
 
 <img width="775" height="713" alt="image" src="https://github.com/user-attachments/assets/4667e934-0433-481a-a0ef-7c2180c6be2f" />
-
+Textbook demonstration of semantic decoupling in action: the frustration is completely neutralized at the door, and 100% of the reasoning budget goes straight into solving the dependency bug.
 
 ## Core Thesis: Noise vs. Signal in LLM Ergonomics
 
