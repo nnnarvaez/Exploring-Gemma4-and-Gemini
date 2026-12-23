@@ -10,8 +10,10 @@
 ---
 
 <img width="775" height="713" alt="image" src="https://github.com/user-attachments/assets/4667e934-0433-481a-a0ef-7c2180c6be2f" />
+
 Textbook demonstration of semantic decoupling in action: the frustration is completely neutralized at the door, and 100% of the reasoning budget goes straight into solving the dependency bug.
 
+---
 ## Core Thesis: Noise vs. Signal in LLM Ergonomics
 
 When an engineer is four hours deep into a broken build, cursing at a stack trace isn't an attack on a sentient being—it is high-signal frustration. How a model pipeline handles that friction creates a massive divergence in output quality, token efficiency, and developer experience.
